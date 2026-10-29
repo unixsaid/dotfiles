@@ -39,4 +39,3 @@ add-zsh-hook precmd set_cursor
 echo "\n"
 fastfetch
 echo "\n"
-export PATH=$HOME/.local/bin:$PATH
