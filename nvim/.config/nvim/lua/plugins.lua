@@ -88,21 +88,13 @@ local mini_pick_builtin = mini_pick.builtin
 
 mini_pick.setup({})
 
-vim.keymap.set("n", "<leader>pfg", function()
-	mini_pick_builtin.files({ tool = "git" })
-end, { desc = "Pick file with git" })
-vim.keymap.set("n", "<leader>pff", function()
-	mini_pick_builtin.files({ tool = "fd" })
-end, { desc = "Pick file with fd" })
-vim.keymap.set("n", "<leader>pfr", function()
-	mini_pick_builtin.files({ tool = "rg" })
-end, { desc = "Pick file with ripgrep" })
-vim.keymap.set("n", "<leader>pg", mini_pick_builtin.grep, { desc = "Pick grep" })
-vim.keymap.set("n", "<leader>pl", mini_pick_builtin.grep_live, { desc = "Pick grep live" })
-vim.keymap.set("n", "<leader>ph", mini_pick_builtin.help, { desc = "Pick help" })
-vim.keymap.set("n", "<leader>pb", mini_pick_builtin.buffers, { desc = "Pick buffers" })
-vim.keymap.set("n", "<leader>pc", mini_pick_builtin.cli, { desc = "Pick CLI" })
-vim.keymap.set("n", "<leader>pr", mini_pick_builtin.resume, { desc = "Resume last pick" })
+vim.keymap.set("n", "<leader>ff", mini_pick_builtin.files, { desc = "Pick file" })
+vim.keymap.set("n", "<leader>fg", mini_pick_builtin.grep, { desc = "Pick grep" })
+vim.keymap.set("n", "<leader>fl", mini_pick_builtin.grep_live, { desc = "Pick grep live" })
+vim.keymap.set("n", "<leader>fh", mini_pick_builtin.help, { desc = "Pick help" })
+vim.keymap.set("n", "<leader>fb", mini_pick_builtin.buffers, { desc = "Pick buffers" })
+vim.keymap.set("n", "<leader>fc", mini_pick_builtin.cli, { desc = "Pick CLI" })
+vim.keymap.set("n", "<leader>fr", mini_pick_builtin.resume, { desc = "Resume last pick" })
 
 local mini_clue = require("mini.clue")
 
