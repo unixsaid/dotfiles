@@ -15,7 +15,8 @@ vim.pack.add({
 	"https://github.com/nvim-mini/mini.nvim",
 })
 
--- Theme
+-- vague.nvim
+
 vim.cmd.colorscheme("vague")
 
 -- mason.nvim
