@@ -13,7 +13,12 @@ opt.tabstop = 2
 opt.softtabstop = 2
 opt.shiftwidth = 2
 
+vim.opt.list = true
+vim.opt.listchars:append({ tab = "│ " })
+
 -- BEHAVIOR
+
+opt.cmdheight = 0
 
 opt.timeoutlen = 1000
 opt.updatetime = 2000

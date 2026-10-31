@@ -1,3 +1,5 @@
+-- This file does not include plugin-related keymaps
+
 vim.keymap.set("n", "<leader>sd", vim.diagnostic.open_float, { desc = "Open diagnostic" })
 vim.keymap.set("i", "<C-C>", function()
 	vim.lsp.completion.get()
