@@ -73,15 +73,19 @@ conform_nvim.setup({
 	},
 })
 
--- mini.nvim
+-- mini.icons
 
 local mini_icons = require("mini.icons")
 
 mini_icons.setup({})
 
+-- mini.tabline
+
 local mini_tabline = require("mini.tabline")
 
 mini_tabline.setup({})
+
+-- mini.pick
 
 local mini_pick = require("mini.pick")
 local mini_pick_builtin = mini_pick.builtin
@@ -95,6 +99,8 @@ vim.keymap.set("n", "<leader>fh", mini_pick_builtin.help, { desc = "Pick help" }
 vim.keymap.set("n", "<leader>fb", mini_pick_builtin.buffers, { desc = "Pick buffers" })
 vim.keymap.set("n", "<leader>fc", mini_pick_builtin.cli, { desc = "Pick CLI" })
 vim.keymap.set("n", "<leader>fr", mini_pick_builtin.resume, { desc = "Resume last pick" })
+
+-- mini.clue
 
 local mini_clue = require("mini.clue")
 
