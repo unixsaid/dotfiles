@@ -1,3 +1,11 @@
+vim.keymap.set("n", "<leader>ca", vim.lsp.buf.code_action, { desc = "Select a code action" })
+vim.keymap.set("n", "<leader>cu", vim.lsp.buf.references, { desc = "List symbol references" })
+vim.keymap.set("n", "<leader>cf", vim.lsp.buf.format, { desc = "Format buffer using LSP" })
+vim.keymap.set("n", "<leader>cd", vim.lsp.buf.definition, { desc = "Go to definition" })
+vim.keymap.set("n", "<leader>cD", vim.lsp.buf.declaration, { desc = "Go to declaration" })
+vim.keymap.set("n", "<leader>ci", vim.lsp.buf.implementation, { desc = "Go to implementation" })
+vim.keymap.set("n", "<leader>ct", vim.lsp.buf.type_definition, { desc = "Go to type definition" })
+
 vim.api.nvim_create_autocmd("LspAttach", {
 	callback = function(args)
 		local client = vim.lsp.get_client_by_id(args.data.client_id)
@@ -13,12 +21,4 @@ vim.api.nvim_create_autocmd("LspAttach", {
 
 		vim.lsp.completion.enable(true, client.id, args.buf, { autotrigger = true })
 	end,
-})
-
-vim.diagnostic.config({
-	virtual_text = true,
-	signs = true,
-	underline = true,
-	update_in_insert = false,
-	severity_sort = true,
 })

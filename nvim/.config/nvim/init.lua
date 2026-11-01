@@ -2,6 +2,7 @@ vim.g.mapleader = " "
 
 require("options")
 require("autocmds")
-require("keymaps")
+require("buffers")
 require("lsp")
+require("diagnostics")
 require("plugins")
